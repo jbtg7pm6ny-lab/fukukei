@@ -37,6 +37,10 @@ header nav a:last-child {
     padding-right: 0;
 }
 
+.menu-btn {
+    display: none;
+}
+
 .top-bar {
     position: relative;
     text-align: center;
@@ -174,12 +178,20 @@ header nav a:last-child {
 
 
 @media (max-width: 600px) {
+    display: block;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
     header nav {
         gap: 8px;
         font-size: 12px;
+        display: none;
+        flex-direction: column;
     
     }
     header nav a {
         padding-right: 8px;
+        display: flex;
     }
-}
