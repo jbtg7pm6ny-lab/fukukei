@@ -1,7 +1,12 @@
 
 @media (max-width: 600px) {
-    .liderimg {
-        height: auto;
+    header nav {
+        gap: 8px;
+        font-size: 12px;
+    
+    }
+    header nav a {
+        padding-right: 8px;
     }
 }
 
