@@ -1,0 +1,181 @@
+
+@media (max-width: 600px) {
+    .liderimg {
+        height: auto;
+    }
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+header {
+    padding: 16px;
+    text-align: center;
+}
+
+header nav {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+    justify-content: center;
+    border-top:1px solid black;
+    padding-top: 8px;
+}
+
+header a {
+    color: black;
+    text-decoration: none;
+}
+
+header nav a {
+    border-right: 1px solid black;
+    padding-right: 16px;
+}
+
+header nav a:last-child {
+    border-right: none;
+    padding-right: 0;
+}
+
+.top-bar {
+    position: relative;
+    text-align: center;
+}
+
+.my-name {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    color: green;
+}
+
+.slider img {
+    width:100%;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    object-fit: cover;
+    display: none;
+    object-fit: contain;
+}
+
+.slider img:first-child {
+    display: block
+}
+
+.slider {
+    position: relative;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 32px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.prev {
+    left: 16px;
+}
+
+.next {
+    right: 16px;
+}
+
+.band-area {
+    position: relative;
+    align-items: center;
+    padding: 16px;
+    background-color: black;
+
+}
+
+.band-small{
+    font-size: 16px;
+    color: white;
+}
+
+.sns {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.sns a {
+    color: black;
+    text-decoration: none;
+}
+
+.photo-bg {
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.new-songs {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    align-items: center;
+}
+
+.song img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.news-mv {
+    display: flex;
+    gap: 32px;
+    padding: 16px;
+}
+
+.news {
+    flex: 1;
+}
+
+.mv {
+    flex: 1;
+}
+
+.discography {
+    padding: 16px;
+    text-align: center;
+}
+
+.discography nav {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+    justify-content: center;
+}
+
+.discography a {
+    color: black;
+    text-decoration: none;
+}
+
+.band-link {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.band-link a {
+    color: orange;
+    text-decoration: none;
+}
