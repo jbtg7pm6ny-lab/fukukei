@@ -227,6 +227,11 @@ header nav a:last-child {
     .new-songs {
         gap: 8px;
         padding: 12px;
+        flex-wrap: wrap;
+    }
+    .new-songs a {
+        width:100%;
+        text-align: right;
     }
     .song img {
         width: 28vw;
