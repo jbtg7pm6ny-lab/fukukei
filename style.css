@@ -37,6 +37,10 @@ header nav a:last-child {
     padding-right: 0;
 }
 
+.menu-name {
+    display: none;
+}
+
 .menu-btn {
     display: none;
 }
@@ -202,27 +206,37 @@ header nav a:last-child {
         color: white;
     }
     header nav.open {
-        display: flex;
-        position: absolute;
-        top:56px;
-        right: 16px;
-        background-color: rgba(0,0,0,0.7);
-        padding: 16px;
-        z-index: 10;
-        font-size: 16px;
-       .sns  {
-        position: static;
-        transform: none;
-        justify-content: center;
-        margin-top: 8px;
-        border-top: 1px solid rgba(255,255,255,0.3);
-        padding-top: 12px;
-        }
-        .sns a {
-            color: white;
-        }
-
-    }
+    display: flex;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 60vw;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 56px 28px 24px;
+    z-index: 10;
+    font-size: 20px;
+    gap: 24px;
+}
+.sns {
+    position: static;
+    transform: none;
+    justify-content: center;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 12px;
+}
+.sns a {
+    color: white;
+}
+.menu-btn {
+    z-index: 20;
+}
+header:has(nav.open) .menu-btn {
+    color: white;
+}
 
     .new-songs {
         gap: 8px;
@@ -236,5 +250,14 @@ header nav a:last-child {
     .song img {
         width: 28vw;
         height: 28vw;
+    }
+    .menu-name {
+        display: block;
+        color: white;
+        font-size: 24px;
+        font-weight: hold;
+    }
+    body.menu-open {
+        overflow: hidden;
     }
 }

@@ -24,4 +24,5 @@ const nav = document.querySelector("header nav");
 
 menuBtn.addEventListener("click", function (){
     nav.classList.toggle("open");
+    document.body.classList.toggle("menu-open");
 });
