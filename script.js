@@ -18,3 +18,10 @@ document.querySelector(".prev").addEventListener("click", () => {
     now = (now - 1 + photos.length) % photos.length;
     photos[now].style.display = "block";
 });
+
+const menuBtn = document.querySelector(".menu-btn");
+const nav = document.querySelector("header nav");
+
+menuBtn.addEventListener("click", function (){
+    nav.classList.toggle("open");
+});

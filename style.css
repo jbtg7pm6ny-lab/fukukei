@@ -178,6 +178,7 @@ header nav a:last-child {
 
 
 @media (max-width: 600px) {
+    .menu-btn {
     display: block;
     font-size: 24px;
     background: none;
@@ -193,5 +194,8 @@ header nav a:last-child {
     }
     header nav a {
         padding-right: 8px;
+    }
+    header nav.open {
         display: flex;
     }
+}
