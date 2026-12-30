@@ -1,16 +1,3 @@
-
-@media (max-width: 600px) {
-    header nav {
-        gap: 8px;
-        font-size: 12px;
-    
-    }
-    header nav a {
-        padding-right: 8px;
-    }
-}
-
-
 * {
     margin: 0;
     padding: 0;
@@ -183,4 +170,16 @@ header nav a:last-child {
 .band-link a {
     color: orange;
     text-decoration: none;
+}
+
+
+@media (max-width: 600px) {
+    header nav {
+        gap: 8px;
+        font-size: 12px;
+    
+    }
+    header nav a {
+        padding-right: 8px;
+    }
 }
