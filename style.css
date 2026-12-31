@@ -6,6 +6,12 @@
 
 body {
     font-family: sans-serif;
+    background: linear-gradient(135deg, #050505 0%, #2b0508 45%, #03130b 100%);
+    color: white;
+}
+
+a {
+    color: #c084fc;
 }
 
 header {
@@ -23,7 +29,7 @@ header nav {
 }
 
 header a {
-    color: black;
+    color: #c084fc;
     text-decoration: none;
 }
 
@@ -79,7 +85,11 @@ header nav a:last-child {
     top: 50%;
     transform: translateY(-50%);
     font-size: 32px;
-    background: none;
+    color: white;
+    background: rgba(0,0,0,0.45);
+    width:48px;
+    height:48px;
+    border-radius: 50%;
     border: none;
     cursor: pointer;
 }
@@ -115,7 +125,7 @@ header nav a:last-child {
 }
 
 .sns a {
-    color: black;
+    color: #c084fc;
     text-decoration: none;
 }
 
@@ -165,7 +175,7 @@ header nav a:last-child {
 }
 
 .discography a {
-    color: black;
+    color: #c084fc;
     text-decoration: none;
 }
 
@@ -184,13 +194,14 @@ header nav a:last-child {
 @media (max-width: 600px) {
     .menu-btn {
     display: block;
-    font-size: 24px;
+    font-size: 32px;
     background: none;
     border: none;
     cursor: pointer;
     position: absolute;
     top:16px;
     right: 16px;
+    color: white;
 }
     header nav {
         gap: 8px;
@@ -203,7 +214,7 @@ header nav a:last-child {
     header nav a {
         padding-right: 8px;
         border-right: none;
-        color: white;
+        color:  #c084fc;
     }
     header nav.open {
     display: flex;
@@ -229,10 +240,11 @@ header nav a:last-child {
     padding-top: 12px;
 }
 .sns a {
-    color: white;
+    color: #c084fc;
 }
 .menu-btn {
     z-index: 20;
+
 }
 header:has(nav.open) .menu-btn {
     color: white;
