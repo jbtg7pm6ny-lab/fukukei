@@ -357,4 +357,12 @@ header:has(nav.open) .menu-btn {
         display: flex;
         gap: 12px;
     }
+
+    .prev, .next {
+        display: none;
+    }
+
+    .news-mv {
+        flex-direction: column;
+    }
 }
