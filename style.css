@@ -365,13 +365,13 @@ header:has(nav.open) .menu-btn {
     body.menu-open {
         overflow: hidden;
     }
-    .slider {
-        height: 100dvh;
-    }
+    
+    
     .menu-band {
         display: block;
         white-space: nowrap;
         font-size: 16px;
+        margin-bottom: 24px;
         
     }
     .band-area {
@@ -402,6 +402,7 @@ header:has(nav.open) .menu-btn {
 
     .hero {
         padding-top: 80px;
+        height: 78dvh;
     }
     .jacket-box {
         width: 28vw;
