@@ -17,6 +17,12 @@ a {
 header {
     padding: 16px;
     text-align: center;
+    position: fixed;
+    top:0;
+    left: 0;
+    z-index: 30;
+    background: rgba(5,5,5,0.95);
+    width: 100%;
 }
 
 header nav {
@@ -58,11 +64,10 @@ header nav a:last-child {
 }
 
 .my-name {
-    font-size: 32px;
     font-weight: bold;
     text-align: center;
     color: white;
-    font-size: 40px;
+    font-size: 34px;
     letter-spacing: 4px;
     font-family: "Klee One", sans-serif;
 }
@@ -110,10 +115,10 @@ header nav a:last-child {
 }
 
 .band-area {
-    position: absolute;
-    top: -48px;
+    position: fixed;
+    top: 72px;
     right: 16px;
-    z-index: 5;
+    z-index: 31;
     align-items: center;
     padding: 16px;
     background-color: transparent;
@@ -209,6 +214,7 @@ header nav a:last-child {
     display:flex;
     flex-direction:column;
     overflow: hidden;
+    padding-top: 120px;
 }
 
 .slider {
@@ -251,6 +257,32 @@ header nav > a:first-of-type {
     margin: 16px 0;
 }
 
+.news a, .mv a {
+    display: block;
+    text-align: right;
+}
+
+.jacket-box {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-weight: hold;
+    letter-spacing: 2px;
+}
+.jacket-1 {
+    background: linear-gradient(135deg, #2b0508, #7f1d1d);
+}
+.jacket-2 {
+    background: linear-gradient(135deg, #03130b, #14532d);
+}
+.jacket-3 {
+    background: linear-gradient(135deg, #1e1b4b, #7e22ce);
+}
+
 
 @media (max-width: 1100px) {
     .menu-btn {
@@ -260,8 +292,8 @@ header nav > a:first-of-type {
     border: none;
     cursor: pointer;
     position: absolute;
-    top:16px;
-    right: 16px;
+    top:0px;
+    right: 0px;
     color: white;
 }
     header nav {
@@ -338,6 +370,8 @@ header:has(nav.open) .menu-btn {
     }
     .menu-band {
         display: block;
+        white-space: nowrap;
+        font-size: 16px;
         
     }
     .band-area {
@@ -364,5 +398,15 @@ header:has(nav.open) .menu-btn {
 
     .news-mv {
         flex-direction: column;
+    }
+
+    .hero {
+        padding-top: 80px;
+    }
+    .jacket-box {
+        width: 28vw;
+        height:28vw;
+        font-size: 12px
+
     }
 }
